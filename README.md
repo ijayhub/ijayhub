@@ -150,6 +150,16 @@ Some editions are practical. Some are reflections. Some start with a random thou
 
 ---
 
+<a href="https://certdirectory.io/profile/ijcent?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/ijcent.svg?style=card&theme=dark">
+    <img alt="Ijeoma Igboagu on CertDirectory" src="https://certdirectory.io/badge/ijcent.svg?style=card">
+  </picture>
+</a>
+
+
+---
+
 # 🚀 Featured Projects
 
 ## Continuous Delivery Pipeline with AWS
