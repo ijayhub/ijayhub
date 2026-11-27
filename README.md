@@ -127,6 +127,27 @@ View All Certifications
 
 ---
 
+## SubmitReady: AWS Community Builders Application Review Tool
+
+**An independent application review tool for AWS Community Builders applicants**
+
+Built SubmitReady to help applicants review their articles, GitHub projects, videos and other contributions before submitting an AWS Community Builders application.
+
+It analyses category relevance, link age, technical depth and possible gaps, providing findings and recommendations to help applicants make more informed decisions.
+
+
+<div align="center">
+<img width="400" height="200" alt="SubmitReady_ Check Your Links Before Applying" src="https://github.com/user-attachments/assets/3a5e2fa2-8f94-42e6-b6bd-601f34b5d3b5" />
+
+📺 [Watch the Demo](https://youtu.be/CqfLgEUXFYk)
+
+  
+</div>
+
+🌐 [Visit SubmitReady](https://submitready.cloud/)
+
+**Status:** Beta
+
 ---
 
 # 📬 LinkedIn Newsletter
