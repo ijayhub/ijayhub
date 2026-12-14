@@ -8,7 +8,7 @@ I work around Cloud, DevOps, Kubernetes and technical education. I enjoy buildin
 
 My focus areas include:
 
-**AWS | Kubernetes **
+**AWS | Kubernetes**
 
 <div align="center">
   <img width="100%" src="https://cdn.dribbble.com/users/1364029/screenshots/16093268/media/68e82a7fb4904614a9066d6b540c14b2.gif" alt="Cloud and technology banner">
