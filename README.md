@@ -1,3 +1,5 @@
+<img width="2172" height="500" alt="Ijay Cloud DevOps Workspace" src="https://github.com/user-attachments/assets/bf7099aa-bd8f-4746-8ead-6ae4c66a7764" />
+
 # Hi, I'm Ijay!
 
 **Cloud | DevOps | Kubernetes | Technical Writing**
