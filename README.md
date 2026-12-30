@@ -85,11 +85,13 @@ I write to help others understand technical concepts.
 ## Certification
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/ijeoma-igboagu/details/certifications/">
-    <img src="https://images.credly.com/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" width="150" alt="Kubernetes and Cloud Native Associate certification badge"/>
-  </a>
+  <a href="https://certdirectory.io/profile/ijcent?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/ijcent.svg?style=card&theme=dark">
+    <img alt="Ijeoma Igboagu on CertDirectory" src="https://certdirectory.io/badge/ijcent.svg?style=card">
+  </picture>
+</a>
 
-  **Kubernetes and Cloud Native Associate (KCNA)**
 
   Issued by The Linux Foundation
 
