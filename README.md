@@ -92,10 +92,7 @@ I write to help others understand technical concepts.
   </picture>
 </a>
 
-
-  Issued by The Linux Foundation
-
-  <a href="https://www.linkedin.com/in/ijeoma-igboagu/details/certifications/">View my other certifications on LinkedIn</a>
+   <a href="https://www.linkedin.com/in/ijeoma-igboagu/details/certifications/">View my other certifications on LinkedIn</a>
 </div>
 
 ## Other Creative Projects
